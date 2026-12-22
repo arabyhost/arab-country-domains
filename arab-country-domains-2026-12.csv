@@ -1,0 +1,55 @@
+﻿tld,unicode,kind,country,registry,website,whois_server,rdap_url,name_servers,name_servers_with_ipv6,dnssec,dnssec_validates,dnssec_algorithm,iana_updated
+.dz,.dz,country (Latin),Algeria,CERIST,http://www.nic.dz,whois.nic.dz,,6,5,yes,yes,8,2025-10-10
+.bh,.bh,country (Latin),Bahrain,Telecommunications Regulatory Authority (TRA),https://register.bh,whois.bhregistry.bh,https://rdap.bhregistry.bh/rdap/,4,4,yes,yes,13,2026-09-28
+.km,.km,country (Latin),Comoros,Comores Telecom,http://www.domaine.km/,,,3,1,no,,,2020-06-01
+.dj,.dj,country (Latin),Djibouti,Djibouti Telecom S.A,http://www.nic.dj,,,3,0,yes,yes,8,2026-09-10
+.eg,.eg,country (Latin),Egypt,"Egyptian Universities Network (EUN), Supreme Council of Universities",http://www.egregistry.eg/,,,3,2,no,,,2026-08-04
+.iq,.iq,country (Latin),Iraq,Communications and Media Commission (CMC),https://registrar.cmc.iq,whois.cmc.iq,,4,3,no,,,2023-12-18
+.jo,.jo,country (Latin),Jordan,Ministry of Digital Economy and Entrepreneurship (MoDEE),https://www.dns.jo,whois.nic.net.jo,,6,6,no,,,2026-08-17
+.kw,.kw,country (Latin),Kuwait,Communications and Information Technology Regulatory Authority,http://www.nic.kw,,,5,3,yes,yes,8,2024-10-30
+.lb,.lb,country (Latin),Lebanon,Internet Society Lebanon,https://www.lbdr.org.lb,whois.lbdr.org.lb,https://rdap.lbdr.org.lb,9,9,yes,yes,8,2024-02-26
+.ly,.ly,country (Latin),Libya,General Authority of Communications and Informatics (GACI),https://wsm.ltt.ly/,whois.nic.ly,https://rdap.nic.ly,5,3,yes,yes,8,2025-11-01
+.mr,.mr,country (Latin),Mauritania,Université de Nouakchott Al Aasriya,http://www.nic.mr,whois.nic.mr,,5,3,yes,yes,8,2021-06-04
+.ma,.ma,country (Latin),Morocco,Agence Nationale de Réglementation des Télécommunications (ANRT),http://www.registre.ma,whois.registre.ma,,8,6,yes,yes,8,2025-06-08
+.om,.om,country (Latin),Oman,Telecommunications Regulatory Authority (TRA),http://www.registry.om/om/en/?page_id=197,whois.registry.om,,6,6,no,,,2017-11-21
+.ps,.ps,country (Latin),Palestine,"Ministry of Telecommunications & Information Technology, Government Computer Center",http://www.pnina.ps,,,6,4,no,,,2026-09-08
+.qa,.qa,country (Latin),Qatar,Communications Regulatory Authority,https://www.cra.gov.qa/,whois.registry.qa,,9,4,no,,,2022-02-07
+.sa,.sa,country (Latin),Saudi Arabia,"Communications, Space and Technology Commission",http://www.nic.net.sa/,whois.nic.net.sa,,10,10,yes,yes,8,2026-10-13
+.so,.so,country (Latin),Somalia,Ministry of Post and Telecommunications,http://www.nic.so/,whois.nic.so,,2,2,no,,,2016-04-18
+.sd,.sd,country (Latin),Sudan,Sudan Internet Society,http://www.isoc.sd,whois.nic.sd,https://rdap.nic.sd,7,3,no,,,2026-08-05
+.sy,.sy,country (Latin),Syria,National Authority for Information Technology Services (NAITS),http://tld.sy,whois.tld.sy,,2,1,no,,,2026-07-23
+.tn,.tn,country (Latin),Tunisia,Agence Tunisienne d'Internet,http://whois.ati.tn,whois.ati.tn,,6,6,yes,yes,8,2024-08-16
+.ae,.ae,country (Latin),United Arab Emirates,Telecommunications and Digital Government Regulatory Authority (TDRA),http://aeda.ae/,whois.aeda.net.ae,,4,4,no,,,2021-10-19
+.ye,.ye,country (Latin),Yemen,TeleYemen,,whois.y.net.ye,https://rdap.y.net.ye/,5,5,no,,,2025-03-16
+.xn--4gbrim,.موقع,generic (Arabic script),United Kingdom of Great Britain and Northern Ireland (the),Helium TLDs Ltd,http://www.dotmawqe.com,whois.nic.xn--4gbrim,https://rdap.centralnic.com/xn--4gbrim/,4,4,yes,yes,8,2023-11-17
+.xn--fhbei,.كوم,generic (Arabic script),Switzerland,VeriSign Sarl,http://www.verisigninc.com,whois.nic.xn--fhbei,https://tld-rdap.verisign.com/xn--fhbei/v1/,4,4,yes,yes,13,2026-03-30
+.xn--lgbbat1ad8j,.الجزائر,country (Arabic script),Algeria,CERIST,http://www.nic.dz,whois.nic.dz,,2,0,no,,,2026-08-05
+.xn--mgb9awbf,.عمان,country (Arabic script),Oman,Telecommunications Regulatory Authority (TRA),http://www.registry.om,whois.registry.om,,6,6,no,,,2023-03-07
+.xn--mgba3a3ejt,.ارامكو,generic (Arabic script),United States of America (the),Aramco Services Company,http://www.aramco.com,,https://rdap.nic.xn--mgba3a3ejt/,6,6,yes,yes,13/8,2026-12-15
+.xn--mgba3a4f16a,.ایران,country (Arabic script),Iran (Islamic Republic of),Institute for Research in Fundamental Sciences (IPM),http://www.nic.ir,whois.nic.ir,,2,2,no,,,2026-05-14
+.xn--mgba7c0bbn0a,.العليان,generic (Arabic script),Luxembourg,Competrol (Luxembourg) Sarl,http://www.olayan.com/,whois.nic.xn--mgba7c0bbn0a,https://rdap.nic.xn--mgba7c0bbn0a/,6,6,yes,yes,8,2024-05-31
+.xn--mgbaam7a8h,.امارات,country (Arabic script),United Arab Emirates (the),Telecommunications and Digital Government Regulatory Authority (TDRA),http://aeda.ae/,whois.aeda.net.ae,,3,3,no,,,2026-08-05
+.xn--mgbab2bd,.بازار,generic (Arabic script),Switzerland,CORE Association,http://corenic.org,whois.nic.xn--mgbab2bd,https://rdap.nic.xn--mgbab2bd/,4,4,yes,yes,10,2022-01-07
+.xn--mgbah1a3hjkrd,.موريتانيا,country (Arabic script),Mauritania,Université de Nouakchott Al Aasriya,http://www.nic.mr,whois.nic.mr,,5,3,yes,yes,8,2023-03-07
+.xn--mgbai9azgqp6j,.پاکستان,country (Arabic script),Pakistan,National Telecommunication Corporation,,,,3,0,yes,yes,13,2026-02-11
+.xn--mgbayh7gpa,.الاردن,country (Arabic script),Jordan,Ministry of Digital Economy and Entrepreneurship (MoDEE),https://dns.jo/,,,5,5,yes,"no, signatures expired 2026-12-19",8,2026-02-05
+.xn--mgbbh1a,.بارت,country (Arabic script),India,National Internet eXchange of India,https://registry.in,whois.nixiregistry.in,,4,4,yes,yes,13,2026-09-01
+.xn--mgbbh1a71e,.بھارت,country (Arabic script),India,National Internet Exchange of India,https://registry.in,whois.nixiregistry.in,,4,4,yes,yes,13,2026-09-01
+.xn--mgbc0a9azcg,.المغرب,country (Arabic script),Morocco,Agence Nationale de Réglementation des Télécommunications (ANRT),http://www.registre.ma,,,7,6,no,,,2023-03-07
+.xn--mgbca7dzdo,.ابوظبي,generic (Arabic script),United Arab Emirates (the),Abu Dhabi Systems and Information Centre,,whois.nic.xn--mgbca7dzdo,https://rdap.nic.xn--mgbca7dzdo,4,4,yes,yes,8,2019-11-26
+.xn--mgbcpq6gpa1a,.البحرين,country (Arabic script),Bahrain,Telecommunications Regulatory Authority (TRA),https://register.bh,whois.bhregistry.bh,https://rdap.bhregistry.bh/rdap/,4,4,yes,yes,13,2026-09-28
+.xn--mgberp4a5d4ar,.السعودية,country (Arabic script),Saudi Arabia,"Communications, Space and Technology Commission",http://www.nic.net.sa/,whois.nic.net.sa,,10,10,yes,yes,8,2026-02-18
+.xn--mgbgu82a,.ڀارت,country (Arabic script),India,National Internet eXchange of India,https://registry.in,whois.nixiregistry.in,,4,4,yes,yes,13,2026-09-01
+.xn--mgbi4ecexp,.كاثوليك,generic (Arabic script),Holy See (the),Pontificium Consilium de Comunicationibus Socialibus (PCCS) (Pontifical Council for Social Communication),http://www.pccs.va,whois.nic.xn--mgbi4ecexp,https://rdap.nic.xn--mgbi4ecexp/,6,6,yes,yes,13,2026-12-16
+.xn--mgbpl2fh,.سودان,country (Arabic script),Sudan (the),Sudan Internet Society,http://domains.sd,,,2,1,no,,,2023-03-07
+.xn--mgbt3dhd,.همراه,generic (Arabic script),United States of America (the),Emergency Back-End Registry Operator Program - ICANN,https://icann.org/ebero,,https://rdap.nominet.uk/xn--mgbt3dhd/,8,8,yes,yes,8,2025-01-30
+.xn--mgbtx2b,.عراق,country (Arabic script),Iraq,Communications and Media Commission (CMC),http://www.cmc.iq/en/iq.html,whois.cmc.iq,,4,3,no,,,2023-12-18
+.xn--mgbx4cd0ab,.مليسيا,country (Arabic script),Malaysia,MYNIC Berhad,http://www.mynic.my,whois.mynic.my,,6,6,yes,yes,13,2026-08-21
+.xn--ngbc5azd,.شبكة,generic (Arabic script),Australia,International Domain Registry Pty. Ltd.,http://www.dotshabaka.com,whois.nic.xn--ngbc5azd,https://rdap.nic.xn--ngbc5azd/,6,6,yes,yes,13,2026-10-14
+.xn--ngbe9e0a,.بيتك,generic (Arabic script),Kuwait,Kuwait Finance House,http://kfh.com,whois.nic.xn--ngbe9e0a,https://rdap.registry.kfh/rdap/,4,4,yes,yes,13,2026-04-06
+.xn--ngbrx,.عرب,generic (Arabic script),Egypt,League of Arab States,,whois.nic.xn--ngbrx,https://rdap.nic.xn--ngbrx/,4,4,yes,yes,8,2020-05-14
+.xn--ogbpf8fl,.سورية,country (Arabic script),Syrian Arab Republic (the),National Authority for Information Technology Services (NAITS),http://tld.sy,whois.tld.sy,,2,1,no,,,2026-07-23
+.xn--pgbs0dh,.تونس,country (Arabic script),Tunisia,Agence Tunisienne d'Internet,http://www.ati.tn,whois.ati.tn,,6,6,yes,yes,8,2023-03-07
+.xn--wgbh1c,.مصر,country (Arabic script),Egypt,National Telecommunication Regulatory Authority - NTRA,,,,4,0,yes,yes,13,2023-07-25
+.xn--wgbl6a,.قطر,country (Arabic script),Qatar,Communications Regulatory Authority,https://www.cra.gov.qa/,whois.registry.qa,,9,4,no,,,2023-03-07
+.xn--ygbi2ammx,.فلسطين,country (Arabic script),"Palestine, State of",Ministry of Telecom & Information Technology (MTIT),http://www.pnina.ps,whois.pnina.ps,,7,3,no,,,2026-08-05
