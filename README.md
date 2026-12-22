@@ -41,3 +41,7 @@ The facts change. Check the registry's own site before you decide where to regis
 ## License
 
 Creative Commons Attribution 4.0 International. Credit: ArabyHost, https://arabyhost.com/en/guides/arab-country-domains/
+
+## Cite
+
+ArabyHost (2026). *Arab country domains and Arabic-script domain extensions*. Zenodo. https://doi.org/10.5281/zenodo.25543657
