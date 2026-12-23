@@ -18,7 +18,8 @@ curl https://arabyhost.com/api/v1/arab-domains.json
 curl https://arabyhost.com/api/v1/arab-domains/eg.json
 ```
 
-OpenAPI description: https://arabyhost.com/openapi/arab-domains.json
+- Documentation, with every field and examples in curl, JavaScript, Python and PHP: https://arabyhost.com/en/arab-domains-api/ ([Arabic](https://arabyhost.com/arab-domains-api/))
+- OpenAPI description: https://arabyhost.com/openapi/arab-domains.json
 
 ## Columns
 
