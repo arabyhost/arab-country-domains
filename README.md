@@ -9,6 +9,17 @@ The same data as a readable table, with what it means for someone choosing a dom
 - English: https://arabyhost.com/en/guides/arab-country-domains/
 - Arabic: https://arabyhost.com/guides/arab-country-domains/
 
+## Free API
+
+The 37 extensions of the 22 Arab countries as JSON. No key, no sign-up, and browsers may call it from any site:
+
+```sh
+curl https://arabyhost.com/api/v1/arab-domains.json
+curl https://arabyhost.com/api/v1/arab-domains/eg.json
+```
+
+OpenAPI description: https://arabyhost.com/openapi/arab-domains.json
+
 ## Columns
 
 | Column | Meaning |
